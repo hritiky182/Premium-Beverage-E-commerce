@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="hero-bg" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="55%" stop-color="#F2ECE0"/>
+      <stop offset="100%" stop-color="#E7DEC9"/>
+    </linearGradient>
+    <radialGradient id="sun-glow" cx="52%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plinth" x1="0" y1="670" x2="0" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EDE5D6"/>
+      <stop offset="100%" stop-color="#DDD2BE"/>
+    </linearGradient>
+    <linearGradient id="liq-1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9AC88C"/>
+      <stop offset="100%" stop-color="#538446"/>
+    </linearGradient>
+    <linearGradient id="liq-2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFAE52"/>
+      <stop offset="100%" stop-color="#CA5C0E"/>
+    </linearGradient>
+    <linearGradient id="liq-3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F9B59F"/>
+      <stop offset="100%" stop-color="#CA5F45"/>
+    </linearGradient>
+    <linearGradient id="liq-4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBE87E"/>
+      <stop offset="100%" stop-color="#BA961B"/>
+    </linearGradient>
+    <linearGradient id="liq-5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2788E"/>
+      <stop offset="100%" stop-color="#AA253F"/>
+    </linearGradient>
+    <linearGradient id="glass-shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.58"/>
+      <stop offset="22%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="85%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.38"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#hero-bg)"/>
+  <!-- Architectural Moorish arch light silhouette -->
+  <path d="M220 675 V360 C220 175 390 80 600 80 C810 80 980 175 980 360 V675 Z" fill="#FFFFFF" fill-opacity="0.38"/>
+  <circle cx="600" cy="360" r="380" fill="url(#sun-glow)"/>
+
+  <!-- Travertine table surface -->
+  <rect x="0" y="670" width="1200" height="230" fill="url(#plinth)"/>
+  <line x1="0" y1="670" x2="1200" y2="670" stroke="#D3C6B0" stroke-width="2"/>
+
+  <!-- Soft shadows under 5 bottles -->
+  <ellipse cx="220" cy="696" rx="75" ry="15" fill="#292524" fill-opacity="0.14"/>
+  <ellipse cx="410" cy="700" rx="78" ry="16" fill="#292524" fill-opacity="0.15"/>
+  <ellipse cx="600" cy="705" rx="84" ry="17" fill="#292524" fill-opacity="0.18"/>
+  <ellipse cx="790" cy="700" rx="78" ry="16" fill="#292524" fill-opacity="0.15"/>
+  <ellipse cx="980" cy="696" rx="75" ry="15" fill="#292524" fill-opacity="0.14"/>
+
+  <!-- Bottle 1: Pistachio (back left) -->
+  <g transform="translate(135, 250) scale(0.86)">
+    <rect x="74" y="18" width="52" height="26" rx="5" fill="#3E6833"/>
+    <path d="M74 44 H126 L130 62 C132 72 162 94 176 118 C184 134 188 152 188 176 V462 C188 488 170 506 144 506 H56 C30 506 12 488 12 462 V176 C12 152 16 134 24 118 C38 94 68 72 70 62 Z" fill="#FFFFFF" fill-opacity="0.45" stroke="#D2DEC9" stroke-width="2"/>
+    <path d="M18 164 C18 144 26 130 38 120 C56 104 76 98 100 98 C124 98 144 104 162 120 C174 130 182 144 182 164 V458 C182 482 166 498 142 498 H58 C34 498 18 482 18 458 Z" fill="url(#liq-1)"/>
+    <path d="M74 44 H126 L130 62 C132 72 162 94 176 118 C184 134 188 152 188 176 V462 C188 488 170 506 144 506 H56 C30 506 12 488 12 462 V176 C12 152 16 134 24 118 C38 94 68 72 70 62 Z" fill="url(#glass-shine)"/>
+    <path d="M36 168 V454" stroke="#FFFFFF" stroke-opacity="0.52" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bottle 5: Strawberry (back right) -->
+  <g transform="translate(895, 250) scale(0.86)">
+    <rect x="74" y="18" width="52" height="26" rx="5" fill="#9E223A"/>
+    <path d="M74 44 H126 L130 62 C132 72 162 94 176 118 C184 134 188 152 188 176 V462 C188 488 170 506 144 506 H56 C30 506 12 488 12 462 V176 C12 152 16 134 24 118 C38 94 68 72 70 62 Z" fill="#FFFFFF" fill-opacity="0.45" stroke="#EDC5CF" stroke-width="2"/>
+    <path d="M18 164 C18 144 26 130 38 120 C56 104 76 98 100 98 C124 98 144 104 162 120 C174 130 182 144 182 164 V458 C182 482 166 498 142 498 H58 C34 498 18 482 18 458 Z" fill="url(#liq-5)"/>
+    <path d="M74 44 H126 L130 62 C132 72 162 94 176 118 C184 134 188 152 188 176 V462 C188 488 170 506 144 506 H56 C30 506 12 488 12 462 V176 C12 152 16 134 24 118 C38 94 68 72 70 62 Z" fill="url(#glass-shine)"/>
+    <path d="M36 168 V454" stroke="#FFFFFF" stroke-opacity="0.52" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bottle 2: Orange (mid left) -->
+  <g transform="translate(316, 224) scale(0.94)">
+    <rect x="74" y="18" width="52" height="26" rx="5" fill="#BA520B"/>
+    <path d="M74 44 H126 L130 62 C132 72 162 94 176 118 C184 134 188 152 188 176 V462 C188 488 170 506 144 506 H56 C30 506 12 488 12 462 V176 C12 152 16 134 24 118 C38 94 68 72 70 62 Z" fill="#FFFFFF" fill-opacity="0.45" stroke="#F0D2BA" stroke-width="2"/>
+    <path d="M18 164 C18 144 26 130 38 120 C56 104 76 98 100 98 C124 98 144 104 162 120 C174 130 182 144 182 164 V458 C182 482 166 498 142 498 H58 C34 498 18 482 18 458 Z" fill="url(#liq-2)"/>
+    <path d="M74 44 H126 L130 62 C132 72 162 94 176 118 C184 134 188 152 188 176 V462 C188 488 170 506 144 506 H56 C30 506 12 488 12 462 V176 C12 152 16 134 24 118 C38 94 68 72 70 62 Z" fill="url(#glass-shine)"/>
+    <path d="M36 168 V454" stroke="#FFFFFF" stroke-opacity="0.54" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bottle 4: Lemon (mid right) -->
+  <g transform="translate(696, 224) scale(0.94)">
+    <rect x="74" y="18" width="52" height="26" rx="5" fill="#B08D19"/>
+    <path d="M74 44 H126 L130 62 C132 72 162 94 176 118 C184 134 188 152 188 176 V462 C188 488 170 506 144 506 H56 C30 506 12 488 12 462 V176 C12 152 16 134 24 118 C38 94 68 72 70 62 Z" fill="#FFFFFF" fill-opacity="0.48" stroke="#EAE0B2" stroke-width="2"/>
+    <path d="M18 164 C18 144 26 130 38 120 C56 104 76 98 100 98 C124 98 144 104 162 120 C174 130 182 144 182 164 V458 C182 482 166 498 142 498 H58 C34 498 18 482 18 458 Z" fill="url(#liq-4)"/>
+    <path d="M74 44 H126 L130 62 C132 72 162 94 176 118 C184 134 188 152 188 176 V462 C188 488 170 506 144 506 H56 C30 506 12 488 12 462 V176 C12 152 16 134 24 118 C38 94 68 72 70 62 Z" fill="url(#glass-shine)"/>
+    <path d="M36 168 V454" stroke="#FFFFFF" stroke-opacity="0.54" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bottle 3: Peach (front center hero) -->
+  <g transform="translate(498, 194) scale(1.02)">
+    <rect x="74" y="18" width="52" height="26" rx="5" fill="#B9543B"/>
+    <path d="M74 44 H126 L130 62 C132 72 162 94 176 118 C184 134 188 152 188 176 V462 C188 488 170 506 144 506 H56 C30 506 12 488 12 462 V176 C12 152 16 134 24 118 C38 94 68 72 70 62 Z" fill="#FFFFFF" fill-opacity="0.48" stroke="#ECCDC4" stroke-width="2"/>
+    <path d="M18 164 C18 144 26 130 38 120 C56 104 76 98 100 98 C124 98 144 104 162 120 C174 130 182 144 182 164 V458 C182 482 166 498 142 498 H58 C34 498 18 482 18 458 Z" fill="url(#liq-3)"/>
+    <ellipse cx="100" cy="134" rx="64" ry="8" fill="#FFD3C6" fill-opacity="0.58"/>
+    <path d="M74 44 H126 L130 62 C132 72 162 94 176 118 C184 134 188 152 188 176 V462 C188 488 170 506 144 506 H56 C30 506 12 488 12 462 V176 C12 152 16 134 24 118 C38 94 68 72 70 62 Z" fill="url(#glass-shine)"/>
+    <path d="M36 168 V454" stroke="#FFFFFF" stroke-opacity="0.58" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

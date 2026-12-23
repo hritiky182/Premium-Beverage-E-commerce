@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" fill="none">
+  <defs>
+    <linearGradient id="bg-pe" x1="0" y1="0" x2="640" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF8F6"/>
+      <stop offset="58%" stop-color="#FCECE7"/>
+      <stop offset="100%" stop-color="#F6D8CE"/>
+    </linearGradient>
+    <radialGradient id="halo-pe" cx="46%" cy="42%" r="46%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plinth-pe" x1="0" y1="590" x2="0" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2E4DF"/>
+      <stop offset="100%" stop-color="#E4CEC7"/>
+    </linearGradient>
+    <linearGradient id="liq-pe" x1="150" y1="190" x2="390" y2="610" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBCA8"/>
+      <stop offset="48%" stop-color="#EA866B"/>
+      <stop offset="100%" stop-color="#C1553B"/>
+    </linearGradient>
+    <linearGradient id="glass-pe" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.68"/>
+      <stop offset="16%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="80%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="94%" stop-color="#FFFFFF" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="cap-pe" x1="224" y1="68" x2="306" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DB7257"/>
+      <stop offset="55%" stop-color="#B45038"/>
+      <stop offset="100%" stop-color="#843623"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="760" fill="url(#bg-pe)"/>
+  <path d="M110 595 V290 C110 138 205 68 320 68 C435 68 530 138 530 290 V595 Z" fill="#FFFFFF" fill-opacity="0.44"/>
+  <circle cx="290" cy="340" r="260" fill="url(#halo-pe)"/>
+
+  <rect x="0" y="592" width="640" height="168" fill="url(#plinth-pe)"/>
+  <line x1="0" y1="592" x2="640" y2="592" stroke="#E0C7BF" stroke-width="2"/>
+
+  <ellipse cx="265" cy="618" rx="138" ry="22" fill="#4A2118" fill-opacity="0.18"/>
+  <ellipse cx="458" cy="632" rx="68" ry="13" fill="#4A2118" fill-opacity="0.15"/>
+
+  <path d="M228 118 H302 L307 146 C311 164 352 194 374 228 C388 250 392 276 392 312 V562 C392 596 368 618 334 618 H196 C162 618 138 596 138 562 V312 C138 276 142 250 156 228 C178 194 219 164 223 146 Z" fill="#FFFFFF" fill-opacity="0.48" stroke="#EBCBC1" stroke-width="2"/>
+  <path d="M146 276 C146 254 156 235 172 222 C194 204 226 194 265 194 C304 194 336 204 358 222 C374 235 384 254 384 276 V558 C384 588 364 608 332 608 H198 C166 608 146 588 146 558 Z" fill="url(#liq-pe)"/>
+  <ellipse cx="265" cy="230" rx="88" ry="11" fill="#FFD5C9" fill-opacity="0.62"/>
+  <path d="M148 356 Q265 367 382 356" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="2"/>
+  <path d="M148 450 Q265 461 382 450" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M148 540 Q265 551 382 540" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M228 118 H302 L307 146 C311 164 352 194 374 228 C388 250 392 276 392 312 V562 C392 596 368 618 334 618 H196 C162 618 138 596 138 562 V312 C138 276 142 250 156 228 C178 194 219 164 223 146 Z" fill="url(#glass-pe)"/>
+  <path d="M170 278 V556 C170 572 180 584 192 590" stroke="#FFFFFF" stroke-opacity="0.62" stroke-width="7" stroke-linecap="round"/>
+  <path d="M360 292 V546" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+  <rect x="220" y="106" width="90" height="13" rx="5" fill="#BE583F"/>
+  <rect x="224" y="68" width="82" height="39" rx="8" fill="url(#cap-pe)"/>
+
+  <g transform="translate(402, 412)">
+    <path d="M12 14 H100 L90 198 C89 210 74 218 56 218 C38 218 23 210 22 198 Z" fill="#FFFFFF" fill-opacity="0.54" stroke="#EBCBC1" stroke-width="2"/>
+    <path d="M17 62 H95 L86 193 C85 202 72 209 56 209 C40 209 27 202 26 193 Z" fill="url(#liq-pe)"/>
+    <ellipse cx="56" cy="62" rx="39" ry="7" fill="#FFD1C4"/>
+    <path d="M27 28 L33 186" stroke="#FFFFFF" stroke-opacity="0.62" stroke-width="5" stroke-linecap="round"/>
+    <path d="M84 34 L79 180" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>
